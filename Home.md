@@ -1,113 +1,87 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pranay Kumar Reddy Chamala - Portfolio</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #f4f4f4;
-            color: #333;
-        }
-        .container {
-            width: 80%;
-            margin: auto;
-            overflow: hidden;
-        }
-        header {
-            background: #333;
-            color: #fff;
-            padding-top: 30px;
-            min-height: 70px;
-            border-bottom: 5px solid #77aadd;
-            text-align: center;
-        }
-        header h1 {
-            margin: 0;
-            font-size: 2.5em;
-        }
-        nav {
-            text-align: center;
-            padding: 15px 0;
-            background: #444;
-        }
-        nav a {
-            color: #fff;
-            text-decoration: none;
-            padding: 10px 20px;
-            display: inline-block;
-        }
-        section {
-            padding: 20px;
-            background: #fff;
-            margin: 20px 0;
-            border-radius: 10px;
-            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
-        }
-        .contact a {
-            color: #77aadd;
-            text-decoration: none;
-        }
-        footer {
-            text-align: center;
-            padding: 20px;
-            background: #333;
-            color: #fff;
-            margin-top: 20px;
-        }
-    </style>
-</head>
-<body>
-    <header>
-        <h1>Pranay Kumar Reddy Chamala</h1>
-    </header>
-    <nav>
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
-    </nav>
-    <div class="container">
-        <section id="about">
-            <h2>About Me</h2>
-            <p>Data Scientist and AI enthusiast specializing in machine learning, deep learning, and data analytics. Passionate about solving real-world problems using cutting-edge technology.</p>
-        </section>
-        <section id="projects">
-            <h2>Projects</h2>
-            <ul>
-                <li><a href="#">Intelligent Document Assistant</a> - NLP-based document processing.</li>
-                <li><a href="#">NYC Taxi Data Analysis</a> - Predictive modeling for taxi trip forecasting.</li>
-                <li><a href="https://github.com/pranaynani?tab=repositories">View More Projects</a></li>
-            </ul>
-        </section>
-        <section id="experience">
-            <h2>Work Experience</h2>
-            <h3>Capgemini, Bangalore</h3>
-            <p><strong>Data Analyst (Jan 2022 – Aug 2023)</strong><br>
-               Developed dashboards, improved system efficiency, and migrated analytics to the cloud.</p>
-            <p><strong>System Administrator (Aug 2021 – Jan 2022)</strong><br>
-               Managed system security, optimized performance, and enhanced multilingual support.</p>
-        </section>
-        <section id="skills">
-            <h2>Skills</h2>
-            <p><strong>Programming:</strong> Python, MATLAB, C, JAVA</p>
-            <p><strong>Data Visualization:</strong> Tableau, Power BI, Matplotlib</p>
-            <p><strong>Machine Learning:</strong> TensorFlow, Keras, Scikit-learn</p>
-            <p><strong>Certifications:</strong> Spotfire, Machine Learning Advanced, Python for Data Science</p>
-        </section>
-        <section id="contact" class="contact">
-            <h2>Contact</h2>
-            <p>Email: <a href="mailto:pc66524n@pace.edu">pc66524n@pace.edu</a></p>
-            <p>GitHub: <a href="https://github.com/pranaynani?tab=repositories">My GitHub</a></p>
-            <p>LinkedIn: <a href="https://www.linkedin.com/in/pranaykumarreddychamala">My LinkedIn</a></p>
-        </section>
-    </div>
-    <footer>
-        <p>&copy; 2025 Pranay Kumar Reddy Chamala. All Rights Reserved.</p>
-    </footer>
-</body>
-</html>
+# Pranay Kumar Reddy Chamala
+
+## Contact Information
+- **Location:** New York, 10038
+- **Email:** [pc66524n@pace.edu](mailto:pc66524n@pace.edu)
+- **GitHub:** [GitHub Profile](https://github.com/pranaynani?tab=repositories)
+- **LinkedIn:** [LinkedIn Profile](https://www.linkedin.com/in/pranaykumarreddychamala)
+
+---
+
+## Professional Experience
+
+### **Capgemini, Bangalore, India**
+
+#### **Data Analyst** (January 2022 – August 2023)
+- Developed **8+ dashboards** for performance metrics to enhance data visibility.
+- Created performance and usage metrics dashboards to monitor system efficiency and user engagement.
+- Facilitated system upgrades, resulting in **25% improved processing speed** and **50% improved rendering time**.
+- Coordinated the migration of **200+ Spotfire and Tableau dashboards** to cloud infrastructure, achieving **20% reduction in operational costs**.
+
+#### **System Administrator** (August 2021 - January 2022)
+- Served as **project administrator**, managing access and optimizing systems for efficient resource use and data security.
+- Performed regular system maintenance, reducing system-related incidents by **30%** through updates, patches, and performance tuning.
+- Enhanced system **multilingual capabilities** by modifying bootstrap files, improving user experience for international users.
+
+---
+
+## Projects
+
+### **Intelligent Document Assistant** (September 2024 - December 2024)
+- Trained **BERT, T5, and Pegasus** on **CNN and XSum datasets**, achieving a **15% improvement in ROUGE-L scores**.
+- Implemented a hybrid approach using **abstractive summaries** on extracted content for better relevance.
+- Benchmarked models, showing **BERT outperformed T5 and Pegasus by 10%** in accuracy.
+- Integrated **spaCy-based NER** to extract key entities like names, dates, and locations.
+- Integrated a **QA module** using summarization and NER, achieving **90% accuracy** in context-aware responses.
+
+### **NYC Taxi Data Analysis** (September 2024 - December 2024)
+- Analyzed and cleaned **over 1 million taxi trip records** using **Pandas and Matplotlib**.
+- Leveraged **Matplotlib and Seaborn** to identify correlations within the data.
+- Implemented **TensorFlow** to create advanced visualizations of data statistics.
+- Developed over **10 custom graphs** with Matplotlib to illustrate key data variations.
+- Trained a predictive model incorporating **weather data** to enhance ride time forecasting accuracy.
+- Compared **Multi-Layer Perceptron, Linear Regression, and DNN models** based on **RMSProp and MAE losses** to evaluate performance.
+
+---
+
+## Education
+
+### **Pace University, Seidenberg School of Computer Science and Information Systems, New York, NY**
+- **Master of Science in Computer Science** | Concentration: **Data Science** | **GPA: 3.6/4**
+- **Expected Graduation:** May 2025
+
+---
+
+## Relevant Coursework
+- **Deep Learning**
+- **Artificial Intelligence**
+- **Natural Language Processing**
+- **Database Management Systems**
+- **Computer Science and Concepts**
+- **Algorithms and Computing Theory**
+- **Concepts and Structures in Internet Computing**
+- **Computer Vision**
+
+---
+
+## Technical Skills
+
+### **Programming Languages:**
+- Python, MATLAB, C, JAVA
+
+### **Database Management:**
+- SQL, MySQL, NoSQL
+
+### **Data Visualization Tools:**
+- Spotfire, Tableau, Power BI, Matplotlib, Qlik Sense, OBIEE
+
+### **Libraries:**
+- Pandas, NumPy, Scikit-learn, TensorFlow, Keras
+
+### **Machine Learning Algorithms:**
+- Linear Regression, Decision Trees, Random Forest, Support Vector Machines, Neural Networks, U-net, LLM
+
+### **Certifications:**
+- **Spotfire Certification**
+- **Machine Learning from Basic to Advanced**
+- **Python for Data Science and Data Analytics**

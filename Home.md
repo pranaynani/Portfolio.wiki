@@ -1,88 +1,85 @@
-
 # Pranay Kumar Reddy Chamala
 
-## Contact Information
-- **Location:** New York, 10038
-- **Email:** [pc66524n@pace.edu](mailto:pc66524n@pace.edu)
-- **GitHub:** [GitHub Profile](https://github.com/pranaynani?tab=repositories)
-- **LinkedIn:** [LinkedIn Profile](https://www.linkedin.com/in/pranaykumarreddychamala)
+## Welcome to My Portfolio
+
+### **About Me**
+I am a Data Scientist and AI enthusiast with experience in **machine learning, deep learning, and data analytics**. Passionate about solving real-world problems using cutting-edge technology.
 
 ---
 
-## Professional Experience
+## 🔗 Connect with Me
+- 📍 **Location:** New York, 10038
+- 📧 **Email:** [pc66524n@pace.edu](mailto:pc66524n@pace.edu)
+- 🏗 **GitHub:** [My Repositories](https://github.com/pranaynani?tab=repositories)
+- 💼 **LinkedIn:** [My Profile](https://www.linkedin.com/in/pranaykumarreddychamala)
+
+---
+
+## 🏢 Work Experience
 
 ### **Capgemini, Bangalore, India**
 
 #### **Data Analyst** (January 2022 – August 2023)
-- Developed **8+ dashboards** for performance metrics to enhance data visibility.
-- Created performance and usage metrics dashboards to monitor system efficiency and user engagement.
-- Facilitated system upgrades, resulting in **25% improved processing speed** and **50% improved rendering time**.
-- Coordinated the migration of **200+ Spotfire and Tableau dashboards** to cloud infrastructure, achieving **20% reduction in operational costs**.
+- 🚀 **Built 8+ dashboards** to improve data visibility.
+- ⚡ **Enhanced system efficiency** by 25% and rendering time by 50%.
+- ☁ **Migrated 200+ Spotfire & Tableau dashboards** to cloud, cutting costs by 20%.
 
 #### **System Administrator** (August 2021 - January 2022)
-- Served as **project administrator**, managing access and optimizing systems for efficient resource use and data security.
-- Performed regular system maintenance, reducing system-related incidents by **30%** through updates, patches, and performance tuning.
-- Enhanced system **multilingual capabilities** by modifying bootstrap files, improving user experience for international users.
+- 🔒 **Managed system security and access** for optimized resource use.
+- 🔄 **Reduced system incidents by 30%** through proactive maintenance.
+- 🌍 **Enhanced multilingual capabilities** to improve user experience.
 
 ---
 
-## Projects
+## 🚀 Projects
 
-### **Intelligent Document Assistant** (September 2024 - December 2024)
-- Trained **BERT, T5, and Pegasus** on **CNN and XSum datasets**, achieving a **15% improvement in ROUGE-L scores**.
-- Implemented a hybrid approach using **abstractive summaries** on extracted content for better relevance.
-- Benchmarked models, showing **BERT outperformed T5 and Pegasus by 10%** in accuracy.
-- Integrated **spaCy-based NER** to extract key entities like names, dates, and locations.
-- Integrated a **QA module** using summarization and NER, achieving **90% accuracy** in context-aware responses.
+### 🔹 [Intelligent Document Assistant](#)
+- 🤖 **Trained NLP models** (BERT, T5, Pegasus) to achieve 15% higher ROUGE-L scores.
+- 🧠 **Implemented a hybrid summarization approach** for improved relevance.
+- 🏆 **BERT outperformed T5 & Pegasus** by 10% in accuracy.
+- 🔍 Integrated **NER & QA module** for context-aware responses (90% accuracy).
 
-### **NYC Taxi Data Analysis** (September 2024 - December 2024)
-- Analyzed and cleaned **over 1 million taxi trip records** using **Pandas and Matplotlib**.
-- Leveraged **Matplotlib and Seaborn** to identify correlations within the data.
-- Implemented **TensorFlow** to create advanced visualizations of data statistics.
-- Developed over **10 custom graphs** with Matplotlib to illustrate key data variations.
-- Trained a predictive model incorporating **weather data** to enhance ride time forecasting accuracy.
-- Compared **Multi-Layer Perceptron, Linear Regression, and DNN models** based on **RMSProp and MAE losses** to evaluate performance.
+### 🔹 [NYC Taxi Data Analysis](#)
+- 📊 Analyzed **1M+ trip records** with Pandas & Matplotlib.
+- 🌡 **Integrated weather data** to improve ride time forecasting.
+- 🤖 Compared **ML models (MLP, Linear Regression, DNN)** to optimize predictions.
 
----
-
-## Education
-
-### **Pace University, Seidenberg School of Computer Science and Information Systems, New York, NY**
-- **Master of Science in Computer Science** | Concentration: **Data Science** | **GPA: 3.6/4**
-- **Expected Graduation:** May 2025
+### 🔹 [More Projects](https://github.com/pranaynani?tab=repositories)
+- 📂 Click the link to explore my other **AI and Data Science projects**.
 
 ---
 
-## Relevant Coursework
-- **Deep Learning**
-- **Artificial Intelligence**
-- **Natural Language Processing**
-- **Database Management Systems**
-- **Computer Science and Concepts**
-- **Algorithms and Computing Theory**
-- **Concepts and Structures in Internet Computing**
-- **Computer Vision**
+## 🎓 Education
+
+### **Pace University, NY**
+- 🎓 **M.S. in Computer Science** (Concentration: Data Science, **GPA: 3.6/4**)
+- 📅 **Expected Graduation:** May 2025
 
 ---
 
-## Technical Skills
+## 📚 Coursework
+- **Deep Learning** | **AI** | **NLP** | **Database Systems** | **Computer Vision**
 
-### **Programming Languages:**
-- Python, MATLAB, C, JAVA
+---
 
-### **Database Management:**
-- SQL, MySQL, NoSQL
+## 🛠 Technical Skills
 
-### **Data Visualization Tools:**
-- Spotfire, Tableau, Power BI, Matplotlib, Qlik Sense, OBIEE
+### **Languages & Frameworks:**
+- Python, MATLAB, C, JAVA, SQL, NoSQL
 
-### **Libraries:**
-- Pandas, NumPy, Scikit-learn, TensorFlow, Keras
+### **Data Visualization & Tools:**
+- Tableau, Power BI, Matplotlib, Spotfire, Qlik Sense
 
-### **Machine Learning Algorithms:**
-- Linear Regression, Decision Trees, Random Forest, Support Vector Machines, Neural Networks, U-net, LLM
+### **Machine Learning & AI:**
+- TensorFlow, Keras, Scikit-learn, U-net, LLM
 
 ### **Certifications:**
-- **Spotfire Certification**
-- **Machine Learning from Basic to Advanced**
-- **Python for Data Science and Data Analytics**
+- ✅ **Spotfire Certified**
+- ✅ **Machine Learning Advanced**
+- ✅ **Python for Data Science**
+
+---
+
+## 🔗 Explore More
+- 📂 **[GitHub Projects](https://github.com/pranaynani?tab=repositories)**
+- 📧 **[Contact Me](mailto:pc66524n@pace.edu)**
